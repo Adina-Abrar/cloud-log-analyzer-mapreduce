@@ -1,0 +1,17 @@
+
+# Virtual Environment
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Local Environment Secrets (Crucial for DB credentials)
+.env
+.env.local
+
+# App-specific uploads or dynamic storage
+uploads/
+
+# OS-specific system files
+.DS_Store
+Thumbs.db
